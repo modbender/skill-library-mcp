@@ -48,7 +48,7 @@ npm install @clawhub/image-analyzer
 **Purpose**: ML-based AI image detection
 
 **Features**:
-- Pre-trained models (umm-maybe/AI-image-detector)
+- Pre-trained models (umm-maybe/AI-image-detector, or Apache-2.0 CPU `wiltodelta/raiw-source-classify` for 0% FPR on screenshots/diagrams/scans and 10-provider attribution)
 - High accuracy (90-95%)
 - Supports SD, Midjourney, DALL-E
 - Local inference (no API calls)
